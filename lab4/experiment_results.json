@@ -16,7 +16,7 @@
   "cv_roc_auc": 0.786,
   "experiments": [
     {
-      "model": "LogisticRegression (база из лабы 3)",
+      "model": "LogisticRegression",
       "cv_roc_auc": 0.7705,
       "cv_std": 0.049,
       "test_roc_auc": 0.8086,

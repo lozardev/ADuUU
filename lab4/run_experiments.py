@@ -28,7 +28,7 @@ from grader_contracts.ensembles import EnsembleInput
 
 SEED = 42
 
-df = pd.read_csv("german.csv", sep=";")
+df = pd.read_csv("C:\\Urfu\\ADuUU\\lab4\\german.csv", sep=";")
 X = df.drop(columns="Creditability").to_numpy(float)
 y = df["Creditability"].to_numpy(int)
 X_train, X_test, y_train, y_test = train_test_split(
@@ -56,7 +56,7 @@ def boosting_tuned():
 
 
 experiments = {
-    "LogisticRegression (база из лабы 3)": logreg(),
+    "LogisticRegression": logreg(),
     "RandomForest (по умолчанию, 100 деревьев)": RandomForestClassifier(
         random_state=SEED, n_jobs=-1
     ),
