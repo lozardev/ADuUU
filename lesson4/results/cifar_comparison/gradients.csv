@@ -1,0 +1,153 @@
+model,epoch,layer,mean_abs_grad
+FC,1,layers.1.weight,8.164091991602618e-05
+FC,1,layers.3.weight,0.0005307686124069733
+FC,1,layers.5.weight,0.0008759260222177545
+FC,1,layers.7.weight,0.0015946647922646662
+FC,1,layers.9.weight,0.008562778322811937
+FC,2,layers.1.weight,0.00014100700900598895
+FC,2,layers.3.weight,0.0013572307070717216
+FC,2,layers.5.weight,0.0023174885791377164
+FC,2,layers.7.weight,0.0045921807759441435
+FC,2,layers.9.weight,0.021248263597954065
+FC,3,layers.1.weight,0.0001952048041857779
+FC,3,layers.3.weight,0.001806836917239707
+FC,3,layers.5.weight,0.0028434750420274213
+FC,3,layers.7.weight,0.005673379069776274
+FC,3,layers.9.weight,0.0281213823473081
+FC,4,layers.1.weight,0.00023488706392527092
+FC,4,layers.3.weight,0.0022927774843992665
+FC,4,layers.5.weight,0.003650016034953296
+FC,4,layers.7.weight,0.006911517062690109
+FC,4,layers.9.weight,0.0338377597508952
+FC,5,layers.1.weight,0.00029540309242293006
+FC,5,layers.3.weight,0.002546376570535358
+FC,5,layers.5.weight,0.003632136751548387
+FC,5,layers.7.weight,0.006842143600806594
+FC,5,layers.9.weight,0.0337626151740551
+FC,6,layers.1.weight,0.00034560496897029225
+FC,6,layers.3.weight,0.0030353285692399368
+FC,6,layers.5.weight,0.004056322781252675
+FC,6,layers.7.weight,0.007298692566109821
+FC,6,layers.9.weight,0.03576125612016767
+FC,7,layers.1.weight,0.000419137153585325
+FC,7,layers.3.weight,0.003808615801972337
+FC,7,layers.5.weight,0.004968464549165219
+FC,7,layers.7.weight,0.008795450848992914
+FC,7,layers.9.weight,0.04456315468996763
+FC,8,layers.1.weight,0.00043903452024096623
+FC,8,layers.3.weight,0.0035670270735863596
+FC,8,layers.5.weight,0.004510736791417003
+FC,8,layers.7.weight,0.007850204274291173
+FC,8,layers.9.weight,0.03982039517723024
+Residual CNN,1,features.0.weight,0.005252221177215688
+Residual CNN,1,features.3.weight,0.002769511869701091
+Residual CNN,1,features.6.layers.0.weight,0.0005281812673274544
+Residual CNN,1,features.6.layers.2.weight,0.0007482387627533171
+Residual CNN,1,features.7.layers.0.weight,0.0003996852901764214
+Residual CNN,1,features.7.layers.2.weight,0.0003838117218037951
+Residual CNN,1,classifier.1.weight,0.003156630613375455
+Residual CNN,2,features.0.weight,0.016027835808927193
+Residual CNN,2,features.3.weight,0.007321037570363842
+Residual CNN,2,features.6.layers.0.weight,0.0026384450611658394
+Residual CNN,2,features.6.layers.2.weight,0.003269388857006561
+Residual CNN,2,features.7.layers.0.weight,0.0019278918007330503
+Residual CNN,2,features.7.layers.2.weight,0.0013819282867189031
+Residual CNN,2,classifier.1.weight,0.007148542790673673
+Residual CNN,3,features.0.weight,0.023562525340821594
+Residual CNN,3,features.3.weight,0.009963369637262076
+Residual CNN,3,features.6.layers.0.weight,0.004556016734568402
+Residual CNN,3,features.6.layers.2.weight,0.005487646194524132
+Residual CNN,3,features.7.layers.0.weight,0.004185720259556547
+Residual CNN,3,features.7.layers.2.weight,0.0025511187413940206
+Residual CNN,3,classifier.1.weight,0.009071245265658945
+Residual CNN,4,features.0.weight,0.02771716786082834
+Residual CNN,4,features.3.weight,0.011411425104597583
+Residual CNN,4,features.6.layers.0.weight,0.005244608211796731
+Residual CNN,4,features.6.layers.2.weight,0.0057573217927711084
+Residual CNN,4,features.7.layers.0.weight,0.004674480471294373
+Residual CNN,4,features.7.layers.2.weight,0.0028103429067414254
+Residual CNN,4,classifier.1.weight,0.009309565502917394
+Residual CNN,5,features.0.weight,0.05210748116951436
+Residual CNN,5,features.3.weight,0.026287461863830686
+Residual CNN,5,features.6.layers.0.weight,0.014196755742887035
+Residual CNN,5,features.6.layers.2.weight,0.01592314220033586
+Residual CNN,5,features.7.layers.0.weight,0.01491265365621075
+Residual CNN,5,features.7.layers.2.weight,0.006790065832319669
+Residual CNN,5,classifier.1.weight,0.012358449981547892
+Residual CNN,6,features.0.weight,0.04071586637292057
+Residual CNN,6,features.3.weight,0.01924253348261118
+Residual CNN,6,features.6.layers.0.weight,0.010287231882102787
+Residual CNN,6,features.6.layers.2.weight,0.010003083851188421
+Residual CNN,6,features.7.layers.0.weight,0.009190229437081143
+Residual CNN,6,features.7.layers.2.weight,0.005313476984156296
+Residual CNN,6,classifier.1.weight,0.012325907708145678
+Residual CNN,7,features.0.weight,0.04419289738871157
+Residual CNN,7,features.3.weight,0.019910717965103686
+Residual CNN,7,features.6.layers.0.weight,0.010701926075853407
+Residual CNN,7,features.6.layers.2.weight,0.01000806811498478
+Residual CNN,7,features.7.layers.0.weight,0.009380247938679531
+Residual CNN,7,features.7.layers.2.weight,0.005252723625744693
+Residual CNN,7,classifier.1.weight,0.011575927579542622
+Residual CNN,8,features.0.weight,0.05249902850482613
+Residual CNN,8,features.3.weight,0.025417017546715215
+Residual CNN,8,features.6.layers.0.weight,0.015023181884316728
+Residual CNN,8,features.6.layers.2.weight,0.013244486734038219
+Residual CNN,8,features.7.layers.0.weight,0.01269389787921682
+Residual CNN,8,features.7.layers.2.weight,0.006643683474976569
+Residual CNN,8,classifier.1.weight,0.012632690893951803
+Residual + Dropout,1,features.0.weight,0.004964533160091378
+Residual + Dropout,1,features.3.weight,0.002744557161349803
+Residual + Dropout,1,features.6.layers.0.weight,0.0005137381558597554
+Residual + Dropout,1,features.6.layers.2.weight,0.0007032883713691263
+Residual + Dropout,1,features.7.layers.0.weight,0.00036943301074643387
+Residual + Dropout,1,features.7.layers.2.weight,0.00034009535283985315
+Residual + Dropout,1,classifier.2.weight,0.0035958776861662045
+Residual + Dropout,2,features.0.weight,0.013355602539377287
+Residual + Dropout,2,features.3.weight,0.006418565215426497
+Residual + Dropout,2,features.6.layers.0.weight,0.002267524898343254
+Residual + Dropout,2,features.6.layers.2.weight,0.0027470948043628596
+Residual + Dropout,2,features.7.layers.0.weight,0.001567602070281282
+Residual + Dropout,2,features.7.layers.2.weight,0.0012179679251858033
+Residual + Dropout,2,classifier.2.weight,0.007758430117974058
+Residual + Dropout,3,features.0.weight,0.022591341054067016
+Residual + Dropout,3,features.3.weight,0.009781892673345283
+Residual + Dropout,3,features.6.layers.0.weight,0.004267536292900331
+Residual + Dropout,3,features.6.layers.2.weight,0.004847087533562444
+Residual + Dropout,3,features.7.layers.0.weight,0.003506582463160157
+Residual + Dropout,3,features.7.layers.2.weight,0.0024376197325182147
+Residual + Dropout,3,classifier.2.weight,0.009697325527668
+Residual + Dropout,4,features.0.weight,0.02761070750420913
+Residual + Dropout,4,features.3.weight,0.010973339289193973
+Residual + Dropout,4,features.6.layers.0.weight,0.00485683637089096
+Residual + Dropout,4,features.6.layers.2.weight,0.005152300451300107
+Residual + Dropout,4,features.7.layers.0.weight,0.004012823148514144
+Residual + Dropout,4,features.7.layers.2.weight,0.0028401606250554323
+Residual + Dropout,4,classifier.2.weight,0.009457825392019004
+Residual + Dropout,5,features.0.weight,0.04068416391965002
+Residual + Dropout,5,features.3.weight,0.02024629185325466
+Residual + Dropout,5,features.6.layers.0.weight,0.010252286214381456
+Residual + Dropout,5,features.6.layers.2.weight,0.010639185697073117
+Residual + Dropout,5,features.7.layers.0.weight,0.00933811983850319
+Residual + Dropout,5,features.7.layers.2.weight,0.004441230499651283
+Residual + Dropout,5,classifier.2.weight,0.011213793128263205
+Residual + Dropout,6,features.0.weight,0.03979349695146084
+Residual + Dropout,6,features.3.weight,0.01835062535246834
+Residual + Dropout,6,features.6.layers.0.weight,0.009587078966433182
+Residual + Dropout,6,features.6.layers.2.weight,0.008925470494432375
+Residual + Dropout,6,features.7.layers.0.weight,0.007358479517279193
+Residual + Dropout,6,features.7.layers.2.weight,0.004289073927793652
+Residual + Dropout,6,classifier.2.weight,0.01146094559226185
+Residual + Dropout,7,features.0.weight,0.046378232655115426
+Residual + Dropout,7,features.3.weight,0.02220877108629793
+Residual + Dropout,7,features.6.layers.0.weight,0.012047028169035912
+Residual + Dropout,7,features.6.layers.2.weight,0.010961680993204936
+Residual + Dropout,7,features.7.layers.0.weight,0.009646147780586034
+Residual + Dropout,7,features.7.layers.2.weight,0.004959945581504144
+Residual + Dropout,7,classifier.2.weight,0.011691369116306305
+Residual + Dropout,8,features.0.weight,0.049836457590572536
+Residual + Dropout,8,features.3.weight,0.023666189517825842
+Residual + Dropout,8,features.6.layers.0.weight,0.012659589265240356
+Residual + Dropout,8,features.6.layers.2.weight,0.011162439710460603
+Residual + Dropout,8,features.7.layers.0.weight,0.010092778451507911
+Residual + Dropout,8,features.7.layers.2.weight,0.005341120675439015
+Residual + Dropout,8,classifier.2.weight,0.012016834982205182

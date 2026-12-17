@@ -1,0 +1,133 @@
+model,epoch,layer,mean_abs_grad
+Свёрток: 2,1,features.0.weight,0.010886849428061396
+Свёрток: 2,1,features.3.weight,0.006354943689075299
+Свёрток: 2,1,classifier.1.weight,0.005140778390341438
+Свёрток: 2,2,features.0.weight,0.03287155495490879
+Свёрток: 2,2,features.3.weight,0.012192838301416487
+Свёрток: 2,2,classifier.1.weight,0.008771524910116568
+Свёрток: 2,3,features.0.weight,0.036342762294225395
+Свёрток: 2,3,features.3.weight,0.010985858214553446
+Свёрток: 2,3,classifier.1.weight,0.010864450130611658
+Свёрток: 2,4,features.0.weight,0.021522682334762067
+Свёрток: 2,4,features.3.weight,0.007466015056706965
+Свёрток: 2,4,classifier.1.weight,0.011288704175967723
+Свёрток: 2,5,features.0.weight,0.01772599370451644
+Свёрток: 2,5,features.3.weight,0.007376845722319558
+Свёрток: 2,5,classifier.1.weight,0.013426804565824568
+Свёрток: 2,6,features.0.weight,0.016284526675008237
+Свёрток: 2,6,features.3.weight,0.0068401968746911734
+Свёрток: 2,6,classifier.1.weight,0.014681460452266037
+Свёрток: 4,1,features.0.weight,0.002413546830211999
+Свёрток: 4,1,features.3.weight,0.0013768773515039356
+Свёрток: 4,1,features.6.layers.0.weight,0.0011090083808085183
+Свёрток: 4,1,features.6.layers.2.weight,0.0010075419304484967
+Свёрток: 4,1,classifier.1.weight,0.001098696477129124
+Свёрток: 4,2,features.0.weight,0.021845110110007226
+Свёрток: 4,2,features.3.weight,0.008157652642694302
+Свёрток: 4,2,features.6.layers.0.weight,0.007203201676020399
+Свёрток: 4,2,features.6.layers.2.weight,0.007540233127656393
+Свёрток: 4,2,classifier.1.weight,0.008236403402406722
+Свёрток: 4,3,features.0.weight,0.030044513288885355
+Свёрток: 4,3,features.3.weight,0.01417529274476692
+Свёрток: 4,3,features.6.layers.0.weight,0.01767390492022969
+Свёрток: 4,3,features.6.layers.2.weight,0.020222589082550257
+Свёрток: 4,3,classifier.1.weight,0.024009911867324263
+Свёрток: 4,4,features.0.weight,0.019560344459023327
+Свёрток: 4,4,features.3.weight,0.009490854892646894
+Свёрток: 4,4,features.6.layers.0.weight,0.012422129919286817
+Свёрток: 4,4,features.6.layers.2.weight,0.015549969481071457
+Свёрток: 4,4,classifier.1.weight,0.022710432182066143
+Свёрток: 4,5,features.0.weight,0.018584458739496768
+Свёрток: 4,5,features.3.weight,0.007633612462086603
+Свёрток: 4,5,features.6.layers.0.weight,0.009767225419636816
+Свёрток: 4,5,features.6.layers.2.weight,0.012497504969360307
+Свёрток: 4,5,classifier.1.weight,0.023414937837515026
+Свёрток: 4,6,features.0.weight,0.017559915140736848
+Свёрток: 4,6,features.3.weight,0.006506679506856017
+Свёрток: 4,6,features.6.layers.0.weight,0.008872837206581607
+Свёрток: 4,6,features.6.layers.2.weight,0.012216552655445412
+Свёрток: 4,6,classifier.1.weight,0.022151091136038303
+Свёрток: 6,1,features.0.weight,0.00015040910534480645
+Свёрток: 6,1,features.3.weight,8.459136620331265e-05
+Свёрток: 6,1,features.6.layers.0.weight,7.283164700311318e-05
+Свёрток: 6,1,features.6.layers.2.weight,6.85463920717666e-05
+Свёрток: 6,1,features.7.layers.0.weight,5.728471398924739e-05
+Свёрток: 6,1,features.7.layers.2.weight,0.0001403281939929002
+Свёрток: 6,1,classifier.1.weight,0.0004214227446937002
+Свёрток: 6,2,features.0.weight,0.0043576095577009255
+Свёрток: 6,2,features.3.weight,0.001341979357675882
+Свёрток: 6,2,features.6.layers.0.weight,0.0012203560218040366
+Свёрток: 6,2,features.6.layers.2.weight,0.0013086612789265928
+Свёрток: 6,2,features.7.layers.0.weight,0.001303814974562556
+Свёрток: 6,2,features.7.layers.2.weight,0.001589597724887426
+Свёрток: 6,2,classifier.1.weight,0.001641420523810666
+Свёрток: 6,3,features.0.weight,0.017697509203571826
+Свёрток: 6,3,features.3.weight,0.0064419925038237125
+Свёрток: 6,3,features.6.layers.0.weight,0.006442566780606285
+Свёрток: 6,3,features.6.layers.2.weight,0.007937531278003007
+Свёрток: 6,3,features.7.layers.0.weight,0.009218581792083569
+Свёрток: 6,3,features.7.layers.2.weight,0.012555205583339557
+Свёрток: 6,3,classifier.1.weight,0.019661405764054507
+Свёрток: 6,4,features.0.weight,0.016636123589705676
+Свёрток: 6,4,features.3.weight,0.006518739275634289
+Свёрток: 6,4,features.6.layers.0.weight,0.006307848496362567
+Свёрток: 6,4,features.6.layers.2.weight,0.007904402096755803
+Свёрток: 6,4,features.7.layers.0.weight,0.008168297848897055
+Свёрток: 6,4,features.7.layers.2.weight,0.011359919008100405
+Свёрток: 6,4,classifier.1.weight,0.01728885673219338
+Свёрток: 6,5,features.0.weight,0.013001522864215076
+Свёрток: 6,5,features.3.weight,0.005731580196879804
+Свёрток: 6,5,features.6.layers.0.weight,0.005912472144700587
+Свёрток: 6,5,features.6.layers.2.weight,0.00724822623305954
+Свёрток: 6,5,features.7.layers.0.weight,0.008689035254064947
+Свёрток: 6,5,features.7.layers.2.weight,0.013235124933999032
+Свёрток: 6,5,classifier.1.weight,0.020709653035737574
+Свёрток: 6,6,features.0.weight,0.0133343770285137
+Свёрток: 6,6,features.3.weight,0.0054706249793525785
+Свёрток: 6,6,features.6.layers.0.weight,0.005881949356989935
+Свёрток: 6,6,features.6.layers.2.weight,0.0071963244990911335
+Свёрток: 6,6,features.7.layers.0.weight,0.008537720248568803
+Свёрток: 6,6,features.7.layers.2.weight,0.01187045662663877
+Свёрток: 6,6,classifier.1.weight,0.018125463044270873
+6 + Residual,1,features.0.weight,0.012249704130226746
+6 + Residual,1,features.3.weight,0.006664168991846964
+6 + Residual,1,features.6.layers.0.weight,0.0008666895719215972
+6 + Residual,1,features.6.layers.2.weight,0.000878863240359351
+6 + Residual,1,features.7.layers.0.weight,0.0012732578325085342
+6 + Residual,1,features.7.layers.2.weight,0.0011179991452081595
+6 + Residual,1,classifier.1.weight,0.005300749675370753
+6 + Residual,2,features.0.weight,0.03461033140774816
+6 + Residual,2,features.3.weight,0.014259661780670285
+6 + Residual,2,features.6.layers.0.weight,0.0048342805239371955
+6 + Residual,2,features.6.layers.2.weight,0.005626929007121362
+6 + Residual,2,features.7.layers.0.weight,0.00593400992511306
+6 + Residual,2,features.7.layers.2.weight,0.00676172855310142
+6 + Residual,2,classifier.1.weight,0.016650184203172103
+6 + Residual,3,features.0.weight,0.035682347253896296
+6 + Residual,3,features.3.weight,0.016464937652926892
+6 + Residual,3,features.6.layers.0.weight,0.010704850545153022
+6 + Residual,3,features.6.layers.2.weight,0.013633240771014243
+6 + Residual,3,features.7.layers.0.weight,0.012875956279458478
+6 + Residual,3,features.7.layers.2.weight,0.01749787977314554
+6 + Residual,3,classifier.1.weight,0.028978107031434774
+6 + Residual,4,features.0.weight,0.019632705894764513
+6 + Residual,4,features.3.weight,0.00848108550417237
+6 + Residual,4,features.6.layers.0.weight,0.005159774227649905
+6 + Residual,4,features.6.layers.2.weight,0.0059574775223154575
+6 + Residual,4,features.7.layers.0.weight,0.0057805622345767915
+6 + Residual,4,features.7.layers.2.weight,0.007067592232488096
+6 + Residual,4,classifier.1.weight,0.015078721567988396
+6 + Residual,5,features.0.weight,0.015795702347531915
+6 + Residual,5,features.3.weight,0.006833616294898093
+6 + Residual,5,features.6.layers.0.weight,0.004410925161209889
+6 + Residual,5,features.6.layers.2.weight,0.00508554044063203
+6 + Residual,5,features.7.layers.0.weight,0.005019305011956021
+6 + Residual,5,features.7.layers.2.weight,0.006482498502009548
+6 + Residual,5,classifier.1.weight,0.015374845883343369
+6 + Residual,6,features.0.weight,0.015984838944859803
+6 + Residual,6,features.3.weight,0.0074775354587472975
+6 + Residual,6,features.6.layers.0.weight,0.004709840490249917
+6 + Residual,6,features.6.layers.2.weight,0.005654687396599911
+6 + Residual,6,features.7.layers.0.weight,0.0056988635478774086
+6 + Residual,6,features.7.layers.2.weight,0.007021022931439802
+6 + Residual,6,classifier.1.weight,0.01582643500296399

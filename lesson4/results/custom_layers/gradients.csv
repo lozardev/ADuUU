@@ -1,0 +1,131 @@
+model,epoch,layer,mean_abs_grad
+Стандартная CNN,1,features.0.weight,0.010886849428061396
+Стандартная CNN,1,features.3.weight,0.006354943689075299
+Стандартная CNN,1,classifier.1.weight,0.005140778390341438
+Стандартная CNN,2,features.0.weight,0.03287155495490879
+Стандартная CNN,2,features.3.weight,0.012192838301416487
+Стандартная CNN,2,classifier.1.weight,0.008771524910116568
+Стандартная CNN,3,features.0.weight,0.036342762294225395
+Стандартная CNN,3,features.3.weight,0.010985858214553446
+Стандартная CNN,3,classifier.1.weight,0.010864450130611658
+Стандартная CNN,4,features.0.weight,0.021522682334762067
+Стандартная CNN,4,features.3.weight,0.007466015056706965
+Стандартная CNN,4,classifier.1.weight,0.011288704175967723
+Стандартная CNN,5,features.0.weight,0.01772599370451644
+Стандартная CNN,5,features.3.weight,0.007376845722319558
+Стандартная CNN,5,classifier.1.weight,0.013426804565824568
+Свёртка,1,features.0.weight,0.007022379490081221
+Свёртка,1,features.3.weight,0.0033383738991688006
+Свёртка,1,classifier.1.weight,0.0028553471784107387
+Свёртка,2,features.0.weight,0.027783202123828232
+Свёртка,2,features.3.weight,0.008093016687780619
+Свёртка,2,classifier.1.weight,0.005529795016627759
+Свёртка,3,features.0.weight,0.038938511977903545
+Свёртка,3,features.3.weight,0.00856414795271121
+Свёртка,3,classifier.1.weight,0.008092626463621855
+Свёртка,4,features.0.weight,0.023440678720362484
+Свёртка,4,features.3.weight,0.005005964514566585
+Свёртка,4,classifier.1.weight,0.008687181456480175
+Свёртка,5,features.0.weight,0.014404140820261091
+Свёртка,5,features.3.weight,0.004121412508538924
+Свёртка,5,classifier.1.weight,0.01110272342339158
+Swish,1,features.0.weight,0.010314453698811121
+Swish,1,features.3.weight,0.005312722394592129
+Swish,1,classifier.1.weight,0.004721375822555274
+Swish,2,features.0.weight,0.034678031341172755
+Swish,2,features.3.weight,0.010796286340337247
+Swish,2,classifier.1.weight,0.008674993383465335
+Swish,3,features.0.weight,0.03939579357393086
+Swish,3,features.3.weight,0.009733514772960916
+Swish,3,classifier.1.weight,0.011736988992197439
+Swish,4,features.0.weight,0.023901119187939912
+Swish,4,features.3.weight,0.006589705328224227
+Swish,4,classifier.1.weight,0.012724807427730411
+Swish,5,features.0.weight,0.022452989884186536
+Swish,5,features.3.weight,0.006808801379520446
+Swish,5,classifier.1.weight,0.01537897961679846
+SiLU,1,features.0.weight,0.010314453757018782
+SiLU,1,features.3.weight,0.0053127225692151114
+SiLU,1,classifier.1.weight,0.004721375953522511
+SiLU,2,features.0.weight,0.03467802982777357
+SiLU,2,features.3.weight,0.010796286398544908
+SiLU,2,classifier.1.weight,0.008674993325257674
+SiLU,3,features.0.weight,0.03939579345751554
+SiLU,3,features.3.weight,0.009733514540130273
+SiLU,3,classifier.1.weight,0.011736989574274048
+SiLU,4,features.0.weight,0.02390112029388547
+SiLU,4,features.3.weight,0.006589705677470192
+SiLU,4,classifier.1.weight,0.012724807660561055
+SiLU,5,features.0.weight,0.02245298441266641
+SiLU,5,features.3.weight,0.006808801437728107
+SiLU,5,classifier.1.weight,0.015378979791421443
+MixedPool,1,features.0.weight,0.009641504409955814
+MixedPool,1,features.3.weight,0.00556020085059572
+MixedPool,1,classifier.1.weight,0.004662795734475367
+MixedPool,2,features.0.weight,0.030936494702473283
+MixedPool,2,features.3.weight,0.011156076972838491
+MixedPool,2,classifier.1.weight,0.0080525815137662
+MixedPool,3,features.0.weight,0.03972677863202989
+MixedPool,3,features.3.weight,0.011214431171538308
+MixedPool,3,classifier.1.weight,0.01046999785467051
+MixedPool,4,features.0.weight,0.02392373699694872
+MixedPool,4,features.3.weight,0.007812523486791179
+MixedPool,4,classifier.1.weight,0.011113865359220654
+MixedPool,5,features.0.weight,0.017099423857871443
+MixedPool,5,features.3.weight,0.007291203626664355
+MixedPool,5,classifier.1.weight,0.013036694435868412
+AvgPool,1,features.0.weight,0.009089769708225504
+AvgPool,1,features.3.weight,0.004656907782191411
+AvgPool,1,classifier.1.weight,0.004444326725206338
+AvgPool,2,features.0.weight,0.03032373113092035
+AvgPool,2,features.3.weight,0.009768464777152985
+AvgPool,2,classifier.1.weight,0.00749160791747272
+AvgPool,3,features.0.weight,0.04300378216430545
+AvgPool,3,features.3.weight,0.010799571929965168
+AvgPool,3,classifier.1.weight,0.0101319620735012
+AvgPool,4,features.0.weight,0.0280710079241544
+AvgPool,4,features.3.weight,0.007791645999532193
+AvgPool,4,classifier.1.weight,0.010827474761754274
+AvgPool,5,features.0.weight,0.01985876978142187
+AvgPool,5,features.3.weight,0.007253467425471172
+AvgPool,5,classifier.1.weight,0.013008914917008951
+Attention,1,features.0.weight,0.0066911169415107
+Attention,1,features.3.weight,0.0038050025032134727
+Attention,1,classifier.1.weight,0.0030587802320951596
+Attention,2,features.0.weight,0.027137783879879862
+Attention,2,features.3.weight,0.009349362138891593
+Attention,2,classifier.1.weight,0.006107196968514472
+Attention,3,features.0.weight,0.04416655492968857
+Attention,3,features.3.weight,0.011794222868047655
+Attention,3,classifier.1.weight,0.01032986506470479
+Attention,4,features.0.weight,0.028945907717570662
+Attention,4,features.3.weight,0.00918412656756118
+Attention,4,classifier.1.weight,0.012722586572635919
+Attention,5,features.0.weight,0.024365850957110524
+Attention,5,features.3.weight,0.009887471096590161
+Attention,5,classifier.1.weight,0.018058538844343275
+SE,1,features.0.weight,0.00541488484304864
+SE,1,features.3.weight,0.0032156524248421192
+SE,1,features.6.fc1.weight,0.00015385831989078724
+SE,1,features.6.fc2.weight,0.0001980587101115816
+SE,1,classifier.1.weight,0.002643378058564849
+SE,2,features.0.weight,0.020960133348125964
+SE,2,features.3.weight,0.007425053336191922
+SE,2,features.6.fc1.weight,0.0012215976721563493
+SE,2,features.6.fc2.weight,0.0018147059709008317
+SE,2,classifier.1.weight,0.0048985337489284575
+SE,3,features.0.weight,0.03822196461260319
+SE,3,features.3.weight,0.0098543637432158
+SE,3,features.6.fc1.weight,0.00460761139402166
+SE,3,features.6.fc2.weight,0.006924421468283981
+SE,3,classifier.1.weight,0.007621398457558826
+SE,4,features.0.weight,0.027951218653470278
+SE,4,features.3.weight,0.007381352799711749
+SE,4,features.6.fc1.weight,0.0051263031346024945
+SE,4,features.6.fc2.weight,0.009060137759661302
+SE,4,classifier.1.weight,0.00909474995569326
+SE,5,features.0.weight,0.018706731090787798
+SE,5,features.3.weight,0.00646614097058773
+SE,5,features.6.fc1.weight,0.003693852984724799
+SE,5,features.6.fc2.weight,0.007317103387322277
+SE,5,classifier.1.weight,0.011644741054624319
